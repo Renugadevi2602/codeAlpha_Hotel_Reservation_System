@@ -81,17 +81,13 @@ Data files are created or updated by the application as required.
 
 ▶️ Installation and Execution
 
-Step 1: Clone the repository.
+Step 1: Open the project folder in VS Code.
 
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-Step 2: Open the project folder in VS Code.
-
-Step 3: Compile the Java application.
+Step 2: Compile the Java application.
 
 javac HotelReservation.java
 
-Step 4: Run the application.
+Step 3: Run the application.
 
 java HotelReservation
 
